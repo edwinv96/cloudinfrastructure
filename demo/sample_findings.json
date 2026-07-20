@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-07-20T16:00:00+00:00",
+  "metadata": {
+    "provider": "aws",
+    "account_id": "123456789012",
+    "regions": ["us-east-1", "us-west-2", "eu-west-1"],
+    "scanners": ["ebs", "eip", "ec2_idle"],
+    "demo": true
+  },
+  "total_findings": 8,
+  "total_estimated_monthly_savings": 412.45,
+  "findings": [
+    {
+      "resource_id": "vol-0a1b2c3d4e5f67890",
+      "resource_type": "ebs",
+      "region": "us-east-1",
+      "account_id": "123456789012",
+      "status": "unattached",
+      "estimated_monthly_savings": 80.0,
+      "details": {"size_gb": 1000, "volume_type": "gp3"},
+      "cleanup_action": "delete_volume",
+      "risk_level": "low"
+    },
+    {
+      "resource_id": "vol-0fedcba9876543210",
+      "resource_type": "ebs",
+      "region": "us-west-2",
+      "account_id": "123456789012",
+      "status": "unattached",
+      "estimated_monthly_savings": 24.0,
+      "details": {"size_gb": 300, "volume_type": "gp2"},
+      "cleanup_action": "delete_volume",
+      "risk_level": "low"
+    },
+    {
+      "resource_id": "eipalloc-64d9e1f2",
+      "resource_type": "eip",
+      "region": "us-east-1",
+      "account_id": "123456789012",
+      "status": "unassociated",
+      "estimated_monthly_savings": 3.65,
+      "details": {"public_ip": "54.210.123.45", "domain": "vpc"},
+      "cleanup_action": "release_address",
+      "risk_level": "low"
+    },
+    {
+      "resource_id": "eipalloc-91c2b3a4",
+      "resource_type": "eip",
+      "region": "eu-west-1",
+      "account_id": "123456789012",
+      "status": "unassociated",
+      "estimated_monthly_savings": 3.65,
+      "details": {"public_ip": "52.48.67.89", "domain": "vpc"},
+      "cleanup_action": "release_address",
+      "risk_level": "low"
+    },
+    {
+      "resource_id": "i-0abc123def456789",
+      "resource_type": "ec2_idle",
+      "region": "us-east-1",
+      "account_id": "123456789012",
+      "status": "underutilized",
+      "estimated_monthly_savings": 75.92,
+      "details": {"instance_type": "m5.large", "avg_cpu_percent": 1.8, "lookback_days": 14},
+      "cleanup_action": "stop_instance",
+      "risk_level": "medium"
+    },
+    {
+      "resource_id": "i-0fed987654321cba",
+      "resource_type": "ec2_idle",
+      "region": "us-west-2",
+      "account_id": "123456789012",
+      "status": "underutilized",
+      "estimated_monthly_savings": 30.37,
+      "details": {"instance_type": "t3.medium", "avg_cpu_percent": 3.2, "lookback_days": 14},
+      "cleanup_action": "stop_instance",
+      "risk_level": "medium"
+    },
+    {
+      "resource_id": "i-0123456789abcdef0",
+      "resource_type": "ec2_idle",
+      "region": "eu-west-1",
+      "account_id": "123456789012",
+      "status": "underutilized",
+      "estimated_monthly_savings": 191.86,
+      "details": {"instance_type": "m5.xlarge", "avg_cpu_percent": 0.9, "lookback_days": 14},
+      "cleanup_action": "stop_instance",
+      "risk_level": "medium"
+    },
+    {
+      "resource_id": "vol-01122334455667788",
+      "resource_type": "ebs",
+      "region": "eu-west-1",
+      "account_id": "123456789012",
+      "status": "unattached",
+      "estimated_monthly_savings": 3.0,
+      "details": {"size_gb": 40, "volume_type": "gp3"},
+      "cleanup_action": "delete_volume",
+      "risk_level": "low"
+    }
+  ]
+}
